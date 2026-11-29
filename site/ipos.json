@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T09:01:48.596Z",
+  "updatedAt": "2026-11-29T07:12:34.270Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,20 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-integris-medtech",
+      "source": "investorgain",
+      "name": "Integris Medtech",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "listingDate": "2026-12-11",
+      "igUrl": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
+      "syncedAt": "2026-11-29T07:12:34.265Z"
+    },
     {
       "id": "ig-vishwas-refoils-consumer",
       "source": "investorgain",
@@ -92,20 +106,6 @@
       "listingDate": "2026-12-08",
       "igUrl": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
       "syncedAt": "2026-11-23T12:22:35.036Z"
-    },
-    {
-      "id": "ig-integris-medtech",
-      "source": "investorgain",
-      "name": "Integris Medtech",
-      "exchange": "Mainboard",
-      "type": "Mainboard",
-      "statusCode": "U",
-      "openDate": "2026-11-27",
-      "closeDate": "2026-12-01",
-      "allotmentDate": "2026-12-02",
-      "listingDate": "2026-12-04",
-      "igUrl": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-      "syncedAt": "2026-11-20T17:59:30.443Z"
     },
     {
       "id": "nse-AIRPRO",
