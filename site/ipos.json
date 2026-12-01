@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:07:02.313Z",
+  "updatedAt": "2026-12-01T06:51:28.446Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,22 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-shreyas-fabtech",
+      "source": "investorgain",
+      "name": "Shreyas Fabtech",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 70,
+      "lotSize": 2000,
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "2026-12-10",
+      "listingDate": "2026-12-14",
+      "igUrl": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
+      "syncedAt": "2026-12-01T06:51:28.439Z"
+    },
     {
       "id": "ig-integris-medtech",
       "source": "investorgain",
@@ -38,7 +54,41 @@
       "allotmentDate": "2026-12-09",
       "listingDate": "2026-12-11",
       "igUrl": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-      "syncedAt": "2026-11-30T16:07:02.307Z"
+      "syncedAt": "2026-12-01T06:51:28.439Z",
+      "priceHigh": 642,
+      "lotSize": 23
+    },
+    {
+      "id": "ig-shree-balajee-tapes-packaging",
+      "source": "investorgain",
+      "name": "Shree Balajee Tapes & Packaging",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 114,
+      "lotSize": 1200,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "listingDate": "2026-12-11",
+      "igUrl": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
+      "syncedAt": "2026-12-01T06:51:28.438Z"
+    },
+    {
+      "id": "ig-travelstack-tech",
+      "source": "investorgain",
+      "name": "Travelstack Tech",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "priceHigh": 175,
+      "lotSize": 85,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "listingDate": "2026-12-11",
+      "igUrl": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
+      "syncedAt": "2026-12-01T06:51:28.438Z"
     },
     {
       "id": "ig-vishwas-refoils-consumer",
@@ -124,10 +174,10 @@
       "registrar": "Mufg Intime India Private Limited"
     },
     {
-      "id": "ig-matangi-rubber",
-      "source": "investorgain",
-      "name": "Matangi Rubber",
-      "exchange": "Mainboard",
+      "id": "nse-MATANGI",
+      "source": "NSE",
+      "name": "Matangi Rubber Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "priceHigh": 172,
@@ -137,7 +187,10 @@
       "allotmentDate": "2026-12-04",
       "listingDate": "2026-12-08",
       "igUrl": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-      "syncedAt": "2026-11-23T12:22:35.036Z"
+      "syncedAt": "2026-12-01T06:51:28.000Z",
+      "symbol": "MATANGI",
+      "priceLow": 163,
+      "registrar": "Bigshare Services Private Limited"
     },
     {
       "id": "nse-AIRPRO",
