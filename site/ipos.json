@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:51:28.446Z",
+  "updatedAt": "2026-12-02T04:19:59.057Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -25,6 +25,20 @@
       "listingDate": "2026-12-14",
       "igUrl": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
       "syncedAt": "2026-12-01T06:51:28.439Z"
+    },
+    {
+      "id": "ig-gujarat-victory-forging",
+      "source": "investorgain",
+      "name": "Gujarat Victory Forging",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "2026-12-10",
+      "listingDate": "2026-12-14",
+      "igUrl": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
+      "syncedAt": "2026-12-02T04:19:59.052Z"
     },
     {
       "id": "ig-integris-medtech",
@@ -123,36 +137,42 @@
       "syncedAt": "2026-11-30T16:07:02.307Z"
     },
     {
-      "id": "ig-monomark-engineering",
-      "source": "investorgain",
-      "name": "Monomark Engineering",
-      "exchange": "Mainboard",
+      "id": "nse-MONOMARK",
+      "source": "NSE",
+      "name": "Monomark Engineering (India) Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "igUrl": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-      "syncedAt": "2026-11-25T14:18:06.959Z",
+      "syncedAt": "2026-12-02T04:19:58.288Z",
       "openDate": "2026-12-02",
       "closeDate": "2026-12-04",
       "allotmentDate": "2026-12-07",
       "listingDate": "2026-12-09",
       "priceHigh": 65,
-      "lotSize": 225
+      "lotSize": 225,
+      "symbol": "MONOMARK",
+      "priceLow": 60,
+      "registrar": "Bigshare Services Private Limited"
     },
     {
-      "id": "ig-swara-baby-products",
-      "source": "investorgain",
-      "name": "Swara Baby Products",
-      "exchange": "Mainboard",
+      "id": "nse-SWARA",
+      "source": "NSE",
+      "name": "Swara Baby Products Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "igUrl": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-      "syncedAt": "2026-11-27T09:01:48.588Z",
+      "syncedAt": "2026-12-02T04:19:58.288Z",
       "priceHigh": 111,
       "lotSize": 135,
       "openDate": "2026-12-02",
       "closeDate": "2026-12-04",
       "allotmentDate": "2026-12-07",
-      "listingDate": "2026-12-09"
+      "listingDate": "2026-12-09",
+      "symbol": "SWARA",
+      "priceLow": 105,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
       "id": "nse-AJPACK",
