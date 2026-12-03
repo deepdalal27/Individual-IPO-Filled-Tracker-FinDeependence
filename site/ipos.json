@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:19:59.057Z",
+  "updatedAt": "2026-12-03T04:15:37.438Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,20 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-mehta-hitech",
+      "source": "investorgain",
+      "name": "Mehta Hitech",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "allotmentDate": "2026-12-11",
+      "listingDate": "2026-12-15",
+      "igUrl": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
+      "syncedAt": "2026-12-03T04:15:37.432Z"
+    },
     {
       "id": "ig-shreyas-fabtech",
       "source": "investorgain",
@@ -38,7 +52,41 @@
       "allotmentDate": "2026-12-10",
       "listingDate": "2026-12-14",
       "igUrl": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-      "syncedAt": "2026-12-02T04:19:59.052Z"
+      "syncedAt": "2026-12-03T04:15:37.432Z",
+      "priceHigh": 152,
+      "lotSize": 98
+    },
+    {
+      "id": "ig-cloud-interiors",
+      "source": "investorgain",
+      "name": "Cloud Interiors",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 66,
+      "lotSize": 2000,
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "2026-12-10",
+      "listingDate": "2026-12-14",
+      "igUrl": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
+      "syncedAt": "2026-12-03T04:15:37.432Z"
+    },
+    {
+      "id": "ig-yogiraj-powertech",
+      "source": "investorgain",
+      "name": "Yogiraj Powertech",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 81,
+      "lotSize": 1600,
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "2026-12-10",
+      "listingDate": "2026-12-14",
+      "igUrl": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
+      "syncedAt": "2026-12-03T04:15:37.432Z"
     },
     {
       "id": "ig-integris-medtech",
@@ -110,7 +158,7 @@
       "name": "Vishwas Refoils & Consumer",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "U",
+      "statusCode": "O",
       "priceHigh": 90,
       "lotSize": 1600,
       "openDate": "2026-12-03",
@@ -118,13 +166,13 @@
       "allotmentDate": "2026-12-08",
       "listingDate": "2026-12-10",
       "igUrl": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-      "syncedAt": "2026-11-27T09:01:48.588Z"
+      "syncedAt": "2026-12-03T04:15:37.433Z"
     },
     {
-      "id": "ig-encube-ethicals",
-      "source": "investorgain",
-      "name": "Encube Ethicals",
-      "exchange": "Mainboard",
+      "id": "nse-ENCUBE",
+      "source": "NSE",
+      "name": "Encube Ethicals Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "priceHigh": 657,
@@ -134,7 +182,10 @@
       "allotmentDate": "2026-12-08",
       "listingDate": "2026-12-10",
       "igUrl": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-      "syncedAt": "2026-11-30T16:07:02.307Z"
+      "syncedAt": "2026-12-03T04:15:36.818Z",
+      "symbol": "ENCUBE",
+      "priceLow": 625,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
       "id": "nse-MONOMARK",
@@ -770,6 +821,16 @@
       "listingDate": "2026-10-21",
       "igUrl": "https://www.investorgain.com/gmp/hd-fire-protect-ipo/1902/",
       "syncedAt": "2026-11-05T08:44:58.607Z"
+    },
+    {
+      "id": "ig-incred-holdings",
+      "source": "investorgain",
+      "name": "InCred Holdings",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "igUrl": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
+      "syncedAt": "2026-12-03T04:15:37.432Z"
     }
   ]
 }
