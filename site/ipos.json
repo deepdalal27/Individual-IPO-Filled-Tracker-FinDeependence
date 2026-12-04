@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:32:15.759Z",
+  "updatedAt": "2026-12-04T14:05:38.060Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -18,11 +18,13 @@
       "type": "Mainboard",
       "statusCode": "U",
       "igUrl": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-      "syncedAt": "2026-12-04T05:32:15.753Z",
+      "syncedAt": "2026-12-04T14:05:38.053Z",
       "openDate": "2026-12-09",
       "closeDate": "2026-12-11",
       "allotmentDate": "2026-12-14",
-      "listingDate": "2026-12-16"
+      "listingDate": "2026-12-16",
+      "priceHigh": 130,
+      "lotSize": 115
     },
     {
       "id": "ig-aditya-creative-ornaments",
@@ -39,6 +41,38 @@
       "listingDate": "2026-12-16",
       "igUrl": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
       "syncedAt": "2026-12-04T05:32:15.753Z"
+    },
+    {
+      "id": "ig-veritas-finance",
+      "source": "investorgain",
+      "name": "Veritas Finance",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "priceHigh": 351,
+      "lotSize": 42,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "listingDate": "2026-12-16",
+      "igUrl": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
+      "syncedAt": "2026-12-04T14:05:38.053Z"
+    },
+    {
+      "id": "ig-sobo-films-holdings",
+      "source": "investorgain",
+      "name": "Sobo Films Holdings",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 81,
+      "lotSize": 1600,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "listingDate": "2026-12-16",
+      "igUrl": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
+      "syncedAt": "2026-12-04T14:05:38.053Z"
     },
     {
       "id": "ig-mehta-hitech",
@@ -140,9 +174,9 @@
       "syncedAt": "2026-12-03T04:15:37.432Z"
     },
     {
-      "id": "ig-yogiraj-powertech",
-      "source": "investorgain",
-      "name": "Yogiraj Powertech",
+      "id": "nse-YOGIRAJ",
+      "source": "NSE",
+      "name": "Yogiraj Powertech Limited",
       "exchange": "NSE SME",
       "type": "SME",
       "statusCode": "U",
@@ -153,7 +187,10 @@
       "allotmentDate": "2026-12-10",
       "listingDate": "2026-12-14",
       "igUrl": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-      "syncedAt": "2026-12-03T04:15:37.432Z"
+      "syncedAt": "2026-12-04T14:05:37.429Z",
+      "symbol": "YOGIRAJ",
+      "priceLow": 81,
+      "registrar": "Integrated Registry Management Services Private Limited"
     },
     {
       "id": "nse-INTEGRIS",
