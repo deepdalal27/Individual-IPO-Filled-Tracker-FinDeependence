@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:15:37.438Z",
+  "updatedAt": "2026-12-04T05:32:15.759Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,36 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-incred-holdings",
+      "source": "investorgain",
+      "name": "InCred Holdings",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "igUrl": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
+      "syncedAt": "2026-12-04T05:32:15.753Z",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "listingDate": "2026-12-16"
+    },
+    {
+      "id": "ig-aditya-creative-ornaments",
+      "source": "investorgain",
+      "name": "Aditya Creative Ornaments",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 106,
+      "lotSize": 1200,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "listingDate": "2026-12-16",
+      "igUrl": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
+      "syncedAt": "2026-12-04T05:32:15.753Z"
+    },
     {
       "id": "ig-mehta-hitech",
       "source": "investorgain",
@@ -22,12 +52,46 @@
       "allotmentDate": "2026-12-11",
       "listingDate": "2026-12-15",
       "igUrl": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-      "syncedAt": "2026-12-03T04:15:37.432Z"
+      "syncedAt": "2026-12-04T05:32:15.753Z",
+      "priceHigh": 240,
+      "lotSize": 60
     },
     {
-      "id": "ig-shreyas-fabtech",
+      "id": "ig-mother-agri-food",
       "source": "investorgain",
-      "name": "Shreyas Fabtech",
+      "name": "Mother Agri Food",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 42,
+      "lotSize": 3000,
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "allotmentDate": "2026-12-11",
+      "listingDate": "2026-12-15",
+      "igUrl": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
+      "syncedAt": "2026-12-04T05:32:15.753Z"
+    },
+    {
+      "id": "ig-milestone-gears",
+      "source": "investorgain",
+      "name": "Milestone Gears",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "priceHigh": 222,
+      "lotSize": 67,
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "allotmentDate": "2026-12-11",
+      "listingDate": "2026-12-15",
+      "igUrl": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
+      "syncedAt": "2026-12-04T05:32:15.753Z"
+    },
+    {
+      "id": "nse-SFABTECH",
+      "source": "NSE",
+      "name": "Shreyas Fabtech Limited",
       "exchange": "NSE SME",
       "type": "SME",
       "statusCode": "U",
@@ -38,7 +102,10 @@
       "allotmentDate": "2026-12-10",
       "listingDate": "2026-12-14",
       "igUrl": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-      "syncedAt": "2026-12-01T06:51:28.439Z"
+      "syncedAt": "2026-12-04T05:32:15.234Z",
+      "symbol": "SFABTECH",
+      "priceLow": 66,
+      "registrar": "Mufg Intime India Private Limited"
     },
     {
       "id": "ig-gujarat-victory-forging",
@@ -89,10 +156,10 @@
       "syncedAt": "2026-12-03T04:15:37.432Z"
     },
     {
-      "id": "ig-integris-medtech",
-      "source": "investorgain",
-      "name": "Integris Medtech",
-      "exchange": "Mainboard",
+      "id": "nse-INTEGRIS",
+      "source": "NSE",
+      "name": "Integris Medtech Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "openDate": "2026-12-04",
@@ -100,15 +167,18 @@
       "allotmentDate": "2026-12-09",
       "listingDate": "2026-12-11",
       "igUrl": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-      "syncedAt": "2026-11-30T16:07:02.306Z",
+      "syncedAt": "2026-12-04T05:32:15.234Z",
       "priceHigh": 473,
-      "lotSize": 31
+      "lotSize": 31,
+      "symbol": "INTEGRIS",
+      "priceLow": 450,
+      "registrar": "KFin Technologies Limited"
     },
     {
-      "id": "ig-tmc-transformers",
-      "source": "investorgain",
-      "name": "Tmc Transformers (India)",
-      "exchange": "Mainboard",
+      "id": "nse-TMCINDIA",
+      "source": "NSE",
+      "name": "TMC Transformers (India) Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "openDate": "2026-12-04",
@@ -116,14 +186,17 @@
       "allotmentDate": "2026-12-09",
       "listingDate": "2026-12-11",
       "igUrl": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-      "syncedAt": "2026-12-01T06:51:28.439Z",
+      "syncedAt": "2026-12-04T05:32:15.234Z",
       "priceHigh": 642,
-      "lotSize": 23
+      "lotSize": 23,
+      "symbol": "TMCINDIA",
+      "priceLow": 611,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
-      "id": "ig-shree-balajee-tapes-packaging",
-      "source": "investorgain",
-      "name": "Shree Balajee Tapes & Packaging",
+      "id": "nse-SBTAPES",
+      "source": "NSE",
+      "name": "Shree Balajee Tapes and Packaging Limited",
       "exchange": "NSE SME",
       "type": "SME",
       "statusCode": "U",
@@ -134,13 +207,16 @@
       "allotmentDate": "2026-12-09",
       "listingDate": "2026-12-11",
       "igUrl": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-      "syncedAt": "2026-12-01T06:51:28.438Z"
+      "syncedAt": "2026-12-04T05:32:15.234Z",
+      "symbol": "SBTAPES",
+      "priceLow": 114,
+      "registrar": "Mas Services Limited"
     },
     {
-      "id": "ig-travelstack-tech",
-      "source": "investorgain",
-      "name": "Travelstack Tech",
-      "exchange": "Mainboard",
+      "id": "nse-TRAVELPLUS",
+      "source": "NSE",
+      "name": "Travelstack Tech Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "priceHigh": 175,
@@ -150,7 +226,10 @@
       "allotmentDate": "2026-12-09",
       "listingDate": "2026-12-11",
       "igUrl": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-      "syncedAt": "2026-12-01T06:51:28.438Z"
+      "syncedAt": "2026-12-04T05:32:15.234Z",
+      "symbol": "TRAVELPLUS",
+      "priceLow": 166,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
       "id": "ig-vishwas-refoils-consumer",
@@ -821,16 +900,6 @@
       "listingDate": "2026-10-21",
       "igUrl": "https://www.investorgain.com/gmp/hd-fire-protect-ipo/1902/",
       "syncedAt": "2026-11-05T08:44:58.607Z"
-    },
-    {
-      "id": "ig-incred-holdings",
-      "source": "investorgain",
-      "name": "InCred Holdings",
-      "exchange": "Mainboard",
-      "type": "Mainboard",
-      "statusCode": "U",
-      "igUrl": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-      "syncedAt": "2026-12-03T04:15:37.432Z"
     }
   ]
 }
