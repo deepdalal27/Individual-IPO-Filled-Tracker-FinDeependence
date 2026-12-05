@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:05:38.060Z",
+  "updatedAt": "2026-12-05T21:15:51.346Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,20 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-social-worth-technologies",
+      "source": "investorgain",
+      "name": "Social Worth Technologies",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-10",
+      "closeDate": "2026-12-14",
+      "allotmentDate": "2026-12-15",
+      "listingDate": "2026-12-17",
+      "igUrl": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
+      "syncedAt": "2026-12-05T21:15:51.339Z"
+    },
     {
       "id": "ig-incred-holdings",
       "source": "investorgain",
