@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:45:03.908Z",
+  "updatedAt": "2026-12-06T20:23:40.681Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -170,10 +170,10 @@
       "registrar": "Mufg Intime India Private Limited"
     },
     {
-      "id": "ig-gujarat-victory-forging",
-      "source": "investorgain",
-      "name": "Gujarat Victory Forging",
-      "exchange": "Mainboard",
+      "id": "nse-GUJVICTORY",
+      "source": "NSE",
+      "name": "Gujarat Victory Forgings Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "openDate": "2026-12-07",
@@ -181,9 +181,12 @@
       "allotmentDate": "2026-12-10",
       "listingDate": "2026-12-14",
       "igUrl": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-      "syncedAt": "2026-12-03T04:15:37.432Z",
+      "syncedAt": "2026-12-06T20:23:39.779Z",
       "priceHigh": 152,
-      "lotSize": 98
+      "lotSize": 98,
+      "symbol": "GUJVICTORY",
+      "priceLow": 142,
+      "registrar": "KFin Technologies Limited"
     },
     {
       "id": "ig-cloud-interiors",
