@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:03:03.851Z",
+  "updatedAt": "2026-12-07T11:26:57.828Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,36 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-atomberg-technologies",
+      "source": "investorgain",
+      "name": "Atomberg Technologies",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "allotmentDate": "2026-12-16",
+      "listingDate": "2026-12-18",
+      "igUrl": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
+      "syncedAt": "2026-12-07T11:26:57.822Z"
+    },
+    {
+      "id": "ig-oyo",
+      "source": "investorgain",
+      "name": "OYO",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "priceHigh": 13,
+      "lotSize": 1153,
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "allotmentDate": "2026-12-16",
+      "listingDate": "2026-12-18",
+      "igUrl": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
+      "syncedAt": "2026-12-07T11:26:57.822Z"
+    },
     {
       "id": "ig-social-worth-technologies",
       "source": "investorgain",
@@ -22,7 +52,9 @@
       "allotmentDate": "2026-12-15",
       "listingDate": "2026-12-17",
       "igUrl": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-      "syncedAt": "2026-12-05T21:15:51.339Z"
+      "syncedAt": "2026-12-07T11:26:57.822Z",
+      "priceHigh": 179,
+      "lotSize": 83
     },
     {
       "id": "ig-lalbaba-engineering",
@@ -36,7 +68,9 @@
       "allotmentDate": "2026-12-15",
       "listingDate": "2026-12-17",
       "igUrl": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-      "syncedAt": "2026-12-06T11:45:03.901Z"
+      "syncedAt": "2026-12-07T11:26:57.822Z",
+      "priceHigh": 422,
+      "lotSize": 35
     },
     {
       "id": "ig-incred-holdings",
@@ -55,9 +89,9 @@
       "lotSize": 115
     },
     {
-      "id": "ig-aditya-creative-ornaments",
-      "source": "investorgain",
-      "name": "Aditya Creative Ornaments",
+      "id": "nse-ACOL",
+      "source": "NSE",
+      "name": "Aditya Creative Ornaments Limited",
       "exchange": "NSE SME",
       "type": "SME",
       "statusCode": "U",
@@ -68,7 +102,10 @@
       "allotmentDate": "2026-12-14",
       "listingDate": "2026-12-16",
       "igUrl": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-      "syncedAt": "2026-12-04T05:32:15.753Z"
+      "syncedAt": "2026-12-07T11:26:57.304Z",
+      "symbol": "ACOL",
+      "priceLow": 101,
+      "registrar": "Integrated Registry Management Services Private Limited"
     },
     {
       "id": "ig-veritas-finance",
