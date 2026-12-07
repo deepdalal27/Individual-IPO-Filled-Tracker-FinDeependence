@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:23:40.681Z",
+  "updatedAt": "2026-12-07T02:03:03.851Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -194,7 +194,7 @@
       "name": "Cloud Interiors",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "U",
+      "statusCode": "O",
       "priceHigh": 66,
       "lotSize": 2000,
       "openDate": "2026-12-07",
@@ -202,7 +202,7 @@
       "allotmentDate": "2026-12-10",
       "listingDate": "2026-12-14",
       "igUrl": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-      "syncedAt": "2026-12-03T04:15:37.432Z"
+      "syncedAt": "2026-12-07T02:03:03.845Z"
     },
     {
       "id": "nse-YOGIRAJ",
@@ -305,7 +305,7 @@
       "name": "Vishwas Refoils & Consumer",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "O",
+      "statusCode": "CT",
       "priceHigh": 90,
       "lotSize": 1600,
       "openDate": "2026-12-03",
@@ -313,7 +313,7 @@
       "allotmentDate": "2026-12-08",
       "listingDate": "2026-12-10",
       "igUrl": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-      "syncedAt": "2026-12-03T04:15:37.433Z"
+      "syncedAt": "2026-12-07T02:03:03.845Z"
     },
     {
       "id": "nse-ENCUBE",
