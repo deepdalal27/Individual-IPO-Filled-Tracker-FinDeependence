@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:45:52.044Z",
+  "updatedAt": "2026-12-08T11:49:44.693Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -22,7 +22,9 @@
       "allotmentDate": "2026-12-16",
       "listingDate": "2026-12-18",
       "igUrl": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-      "syncedAt": "2026-12-07T11:26:57.822Z"
+      "syncedAt": "2026-12-08T11:49:44.684Z",
+      "priceHigh": 127,
+      "lotSize": 118
     },
     {
       "id": "ig-oyo",
@@ -39,6 +41,22 @@
       "listingDate": "2026-12-18",
       "igUrl": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
       "syncedAt": "2026-12-07T11:26:57.822Z"
+    },
+    {
+      "id": "ig-govindah-nutrition",
+      "source": "investorgain",
+      "name": "Govindah Nutrition",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 178,
+      "lotSize": 800,
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "allotmentDate": "2026-12-16",
+      "listingDate": "2026-12-18",
+      "igUrl": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
+      "syncedAt": "2026-12-08T11:49:44.684Z"
     },
     {
       "id": "ig-social-worth-technologies",
@@ -164,7 +182,7 @@
       "name": "Mother Agri Food",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "U",
+      "statusCode": "O",
       "priceHigh": 42,
       "lotSize": 3000,
       "openDate": "2026-12-08",
@@ -172,7 +190,7 @@
       "allotmentDate": "2026-12-11",
       "listingDate": "2026-12-15",
       "igUrl": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-      "syncedAt": "2026-12-04T05:32:15.753Z"
+      "syncedAt": "2026-12-08T11:49:44.684Z"
     },
     {
       "id": "nse-MILEGEARS",
@@ -1011,6 +1029,16 @@
       "listingDate": "2026-10-21",
       "igUrl": "https://www.investorgain.com/gmp/hd-fire-protect-ipo/1902/",
       "syncedAt": "2026-11-05T08:44:58.607Z"
+    },
+    {
+      "id": "ig-svatantra-microfin",
+      "source": "investorgain",
+      "name": "Svatantra Microfin",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "igUrl": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
+      "syncedAt": "2026-12-08T11:49:44.684Z"
     }
   ]
 }
