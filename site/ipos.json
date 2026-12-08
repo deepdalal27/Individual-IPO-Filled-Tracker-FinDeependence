@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:26:57.828Z",
+  "updatedAt": "2026-12-08T00:45:52.044Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -140,10 +140,10 @@
       "syncedAt": "2026-12-04T14:05:38.053Z"
     },
     {
-      "id": "ig-mehta-hitech",
-      "source": "investorgain",
-      "name": "Mehta Hitech",
-      "exchange": "Mainboard",
+      "id": "nse-MEHTAHITEC",
+      "source": "NSE",
+      "name": "Mehta Hitech Industries Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "openDate": "2026-12-08",
@@ -151,9 +151,12 @@
       "allotmentDate": "2026-12-11",
       "listingDate": "2026-12-15",
       "igUrl": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-      "syncedAt": "2026-12-04T05:32:15.753Z",
+      "syncedAt": "2026-12-08T00:45:51.420Z",
       "priceHigh": 240,
-      "lotSize": 60
+      "lotSize": 60,
+      "symbol": "MEHTAHITEC",
+      "priceLow": 225,
+      "registrar": "KFIN Technologies Limited"
     },
     {
       "id": "ig-mother-agri-food",
@@ -172,10 +175,10 @@
       "syncedAt": "2026-12-04T05:32:15.753Z"
     },
     {
-      "id": "ig-milestone-gears",
-      "source": "investorgain",
-      "name": "Milestone Gears",
-      "exchange": "Mainboard",
+      "id": "nse-MILEGEARS",
+      "source": "NSE",
+      "name": "Milestone Gears Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "priceHigh": 222,
@@ -185,7 +188,10 @@
       "allotmentDate": "2026-12-11",
       "listingDate": "2026-12-15",
       "igUrl": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-      "syncedAt": "2026-12-04T05:32:15.753Z"
+      "syncedAt": "2026-12-08T00:45:51.420Z",
+      "symbol": "MILEGEARS",
+      "priceLow": 211,
+      "registrar": "KFin Technologies Limited"
     },
     {
       "id": "nse-SFABTECH",
@@ -342,7 +348,7 @@
       "name": "Vishwas Refoils & Consumer",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 90,
       "lotSize": 1600,
       "openDate": "2026-12-03",
@@ -350,7 +356,7 @@
       "allotmentDate": "2026-12-08",
       "listingDate": "2026-12-10",
       "igUrl": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-      "syncedAt": "2026-12-07T02:03:03.845Z"
+      "syncedAt": "2026-12-08T00:45:52.039Z"
     },
     {
       "id": "nse-ENCUBE",
