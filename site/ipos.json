@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:49:44.693Z",
+  "updatedAt": "2026-12-08T23:28:48.929Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -91,20 +91,23 @@
       "lotSize": 35
     },
     {
-      "id": "ig-incred-holdings",
-      "source": "investorgain",
-      "name": "InCred Holdings",
-      "exchange": "Mainboard",
+      "id": "nse-INCRDFIN",
+      "source": "NSE",
+      "name": "InCred Holdings Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "igUrl": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-      "syncedAt": "2026-12-04T14:05:38.053Z",
+      "syncedAt": "2026-12-08T23:28:48.238Z",
       "openDate": "2026-12-09",
       "closeDate": "2026-12-11",
       "allotmentDate": "2026-12-14",
       "listingDate": "2026-12-16",
       "priceHigh": 130,
-      "lotSize": 115
+      "lotSize": 115,
+      "symbol": "INCRDFIN",
+      "priceLow": 123,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
       "id": "nse-ACOL",
@@ -126,10 +129,10 @@
       "registrar": "Integrated Registry Management Services Private Limited"
     },
     {
-      "id": "ig-veritas-finance",
-      "source": "investorgain",
-      "name": "Veritas Finance",
-      "exchange": "Mainboard",
+      "id": "nse-VERITASFIN",
+      "source": "NSE",
+      "name": "Veritas Finance Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "priceHigh": 351,
@@ -139,7 +142,10 @@
       "allotmentDate": "2026-12-14",
       "listingDate": "2026-12-16",
       "igUrl": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-      "syncedAt": "2026-12-04T14:05:38.053Z"
+      "syncedAt": "2026-12-08T23:28:48.238Z",
+      "symbol": "VERITASFIN",
+      "priceLow": 333,
+      "registrar": "KFin Technologies Limited"
     },
     {
       "id": "ig-sobo-films-holdings",
