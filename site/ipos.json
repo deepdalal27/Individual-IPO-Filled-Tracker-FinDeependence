@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:28:48.929Z",
+  "updatedAt": "2026-12-09T07:53:57.441Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -153,7 +153,7 @@
       "name": "Sobo Films Holdings",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "U",
+      "statusCode": "O",
       "priceHigh": 81,
       "lotSize": 1600,
       "openDate": "2026-12-09",
@@ -161,7 +161,7 @@
       "allotmentDate": "2026-12-14",
       "listingDate": "2026-12-16",
       "igUrl": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-      "syncedAt": "2026-12-04T14:05:38.053Z"
+      "syncedAt": "2026-12-09T07:53:57.435Z"
     },
     {
       "id": "nse-MEHTAHITEC",
@@ -261,7 +261,7 @@
       "name": "Cloud Interiors",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "O",
+      "statusCode": "CT",
       "priceHigh": 66,
       "lotSize": 2000,
       "openDate": "2026-12-07",
@@ -269,7 +269,7 @@
       "allotmentDate": "2026-12-10",
       "listingDate": "2026-12-14",
       "igUrl": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-      "syncedAt": "2026-12-07T02:03:03.845Z"
+      "syncedAt": "2026-12-09T07:53:57.435Z"
     },
     {
       "id": "nse-YOGIRAJ",
