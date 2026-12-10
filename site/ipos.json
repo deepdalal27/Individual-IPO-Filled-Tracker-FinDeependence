@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:23:12.936Z",
+  "updatedAt": "2026-12-10T11:32:20.696Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,54 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-alps-digital-devices",
+      "source": "investorgain",
+      "name": "Alps Digital Devices",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 118,
+      "lotSize": 1200,
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
+      "listingDate": "2026-12-22",
+      "igUrl": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
+      "syncedAt": "2026-12-10T11:32:20.689Z"
+    },
+    {
+      "id": "ig-meta-tech-ventures",
+      "source": "investorgain",
+      "name": "Meta Tech Ventures",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 77,
+      "lotSize": 1600,
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
+      "listingDate": "2026-12-22",
+      "igUrl": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
+      "syncedAt": "2026-12-10T11:32:20.689Z"
+    },
+    {
+      "id": "ig-dasra-healthcare",
+      "source": "investorgain",
+      "name": "Dasra Healthcare",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 194,
+      "lotSize": 600,
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
+      "listingDate": "2026-12-22",
+      "igUrl": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
+      "syncedAt": "2026-12-10T11:32:20.689Z"
+    },
     {
       "id": "ig-atomberg-technologies",
       "source": "investorgain",
@@ -194,7 +242,7 @@
       "name": "Mother Agri Food",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "O",
+      "statusCode": "CT",
       "priceHigh": 42,
       "lotSize": 3000,
       "openDate": "2026-12-08",
@@ -202,7 +250,7 @@
       "allotmentDate": "2026-12-11",
       "listingDate": "2026-12-15",
       "igUrl": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-      "syncedAt": "2026-12-08T11:49:44.684Z"
+      "syncedAt": "2026-12-10T11:32:20.689Z"
     },
     {
       "id": "nse-MILEGEARS",
