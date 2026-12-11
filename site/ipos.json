@@ -1,16 +1,59 @@
 {
-  "updatedAt": "2026-12-11T04:44:06.061Z",
+  "updatedAt": "2026-12-11T21:53:39.301Z",
   "sources": [
     "NSE",
     "ipopremium.in",
     "investorgain.com"
   ],
   "errors": [
-    "ATOMBERG: The operation was aborted due to timeout",
     "ipopremium: bot check shown, skipped this run"
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-anjali-labtech",
+      "source": "investorgain",
+      "name": "Anjali Labtech",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "allotmentDate": "2026-12-23",
+      "listingDate": "2026-12-28",
+      "igUrl": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
+      "syncedAt": "2026-12-11T21:53:39.296Z"
+    },
+    {
+      "id": "ig-ndr-invit-trust-invit",
+      "source": "investorgain",
+      "name": "NDR InvIT Trust InvIT",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "allotmentDate": "2026-12-23",
+      "listingDate": "2026-12-28",
+      "igUrl": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
+      "syncedAt": "2026-12-11T21:53:39.296Z"
+    },
+    {
+      "id": "ig-appl-containers",
+      "source": "investorgain",
+      "name": "Appl Containers",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "igUrl": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
+      "syncedAt": "2026-12-11T21:53:39.296Z",
+      "priceHigh": 819,
+      "lotSize": 18,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24"
+    },
     {
       "id": "ig-svatantra-microfin",
       "source": "investorgain",
@@ -44,9 +87,9 @@
       "syncedAt": "2026-12-11T04:44:06.054Z"
     },
     {
-      "id": "ig-alps-digital-devices",
-      "source": "investorgain",
-      "name": "Alps Digital Devices",
+      "id": "nse-ADD",
+      "source": "NSE",
+      "name": "Alps Digital Devices Limited",
       "exchange": "NSE SME",
       "type": "SME",
       "statusCode": "U",
@@ -57,7 +100,10 @@
       "allotmentDate": "2026-12-18",
       "listingDate": "2026-12-22",
       "igUrl": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
-      "syncedAt": "2026-12-10T11:32:20.689Z"
+      "syncedAt": "2026-12-11T21:53:38.755Z",
+      "symbol": "ADD",
+      "priceLow": 112,
+      "registrar": "Cameo Corporate Services Limited"
     },
     {
       "id": "ig-meta-tech-ventures",
@@ -93,6 +139,22 @@
       "symbol": "DASRA",
       "priceLow": 184,
       "registrar": "Bigshare Services Private Limited"
+    },
+    {
+      "id": "ig-paptech-corp",
+      "source": "investorgain",
+      "name": "Paptech Corp",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 100,
+      "lotSize": 1200,
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
+      "listingDate": "2026-12-22",
+      "igUrl": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/",
+      "syncedAt": "2026-12-11T21:53:39.296Z"
     },
     {
       "id": "nse-ATOMBERG",
@@ -261,7 +323,7 @@
       "name": "Sobo Films Holdings",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 81,
       "lotSize": 1600,
       "openDate": "2026-12-09",
@@ -269,7 +331,7 @@
       "allotmentDate": "2026-12-14",
       "listingDate": "2026-12-16",
       "igUrl": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-      "syncedAt": "2026-12-11T04:44:06.055Z"
+      "syncedAt": "2026-12-11T21:53:39.296Z"
     },
     {
       "id": "nse-MEHTAHITEC",
@@ -1145,14 +1207,14 @@
       "syncedAt": "2026-11-05T08:44:58.607Z"
     },
     {
-      "id": "ig-appl-containers",
+      "id": "ig-hotel-polo-towers",
       "source": "investorgain",
-      "name": "Appl Containers",
+      "name": "Hotel Polo Towers",
       "exchange": "Mainboard",
       "type": "Mainboard",
       "statusCode": "U",
-      "igUrl": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
-      "syncedAt": "2026-12-11T04:44:06.054Z"
+      "igUrl": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
+      "syncedAt": "2026-12-11T21:53:39.296Z"
     }
   ]
 }
