@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:53:39.301Z",
+  "updatedAt": "2026-12-12T11:49:43.179Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -53,6 +53,34 @@
       "closeDate": "2026-12-21",
       "allotmentDate": "2026-12-22",
       "listingDate": "2026-12-24"
+    },
+    {
+      "id": "ig-hotel-polo-towers",
+      "source": "investorgain",
+      "name": "Hotel Polo Towers",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "igUrl": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
+      "syncedAt": "2026-12-12T11:49:43.170Z",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24"
+    },
+    {
+      "id": "ig-ujin-pharma",
+      "source": "investorgain",
+      "name": "Ujin Pharma",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24",
+      "igUrl": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
+      "syncedAt": "2026-12-12T11:49:43.170Z"
     },
     {
       "id": "ig-svatantra-microfin",
@@ -1205,16 +1233,6 @@
       "listingDate": "2026-10-21",
       "igUrl": "https://www.investorgain.com/gmp/hd-fire-protect-ipo/1902/",
       "syncedAt": "2026-11-05T08:44:58.607Z"
-    },
-    {
-      "id": "ig-hotel-polo-towers",
-      "source": "investorgain",
-      "name": "Hotel Polo Towers",
-      "exchange": "Mainboard",
-      "type": "Mainboard",
-      "statusCode": "U",
-      "igUrl": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
-      "syncedAt": "2026-12-11T21:53:39.296Z"
     }
   ]
 }
