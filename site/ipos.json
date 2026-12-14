@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-13T04:18:39.917Z",
+  "updatedAt": "2026-12-14T08:44:31.572Z",
   "sources": [
     "NSE",
     "ipopremium.in",
     "investorgain.com"
   ],
   "errors": [
-    "NSE: Could not reach NSE: NSE 403 for https://www.nseindia.com/api/all-upcoming-issues?category=ipo; NSE 403 for https://www.nseindia.com/api/ipo-current-issue",
     "ipopremium: bot check shown, skipped this run"
   ],
   "meta": {},
@@ -34,10 +33,26 @@
       "statusCode": "U",
       "openDate": "2026-12-18",
       "closeDate": "2026-12-22",
+      "allotmentDate": "2026-12-28",
+      "listingDate": "2026-12-31",
+      "igUrl": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
+      "syncedAt": "2026-12-14T08:44:31.566Z"
+    },
+    {
+      "id": "ig-apar-advertisers",
+      "source": "investorgain",
+      "name": "Apar Advertisers",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 75,
+      "lotSize": 1600,
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
       "allotmentDate": "2026-12-23",
       "listingDate": "2026-12-28",
-      "igUrl": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
-      "syncedAt": "2026-12-11T21:53:39.296Z"
+      "igUrl": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
+      "syncedAt": "2026-12-14T08:44:31.567Z"
     },
     {
       "id": "ig-appl-containers",
@@ -63,11 +78,13 @@
       "type": "Mainboard",
       "statusCode": "U",
       "igUrl": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
-      "syncedAt": "2026-12-12T11:49:43.170Z",
+      "syncedAt": "2026-12-14T08:44:31.567Z",
       "openDate": "2026-12-17",
       "closeDate": "2026-12-21",
       "allotmentDate": "2026-12-22",
-      "listingDate": "2026-12-24"
+      "listingDate": "2026-12-24",
+      "priceHigh": 268,
+      "lotSize": 55
     },
     {
       "id": "ig-ujin-pharma",
@@ -81,7 +98,9 @@
       "allotmentDate": "2026-12-22",
       "listingDate": "2026-12-24",
       "igUrl": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-      "syncedAt": "2026-12-12T11:49:43.170Z"
+      "syncedAt": "2026-12-14T08:44:31.567Z",
+      "priceHigh": 153,
+      "lotSize": 90
     },
     {
       "id": "ig-carlsberg",
@@ -95,7 +114,25 @@
       "allotmentDate": "2026-12-22",
       "listingDate": "2026-12-24",
       "igUrl": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-      "syncedAt": "2026-12-13T04:18:39.910Z"
+      "syncedAt": "2026-12-14T08:44:31.567Z",
+      "priceHigh": 425,
+      "lotSize": 35
+    },
+    {
+      "id": "ig-harit-industries",
+      "source": "investorgain",
+      "name": "Harit Industries",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 120,
+      "lotSize": 1200,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24",
+      "igUrl": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
+      "syncedAt": "2026-12-14T08:44:31.567Z"
     },
     {
       "id": "ig-svatantra-microfin",
