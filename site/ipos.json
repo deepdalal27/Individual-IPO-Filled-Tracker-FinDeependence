@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:31:05.392Z",
+  "updatedAt": "2026-12-16T02:37:33.935Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -139,26 +139,29 @@
       "syncedAt": "2026-12-14T08:44:31.567Z"
     },
     {
-      "id": "ig-svatantra-microfin",
-      "source": "investorgain",
-      "name": "Svatantra Microfin",
-      "exchange": "Mainboard",
+      "id": "nse-SVATANTRA",
+      "source": "NSE",
+      "name": "Svatantra Microfin Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "igUrl": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-      "syncedAt": "2026-12-11T04:44:06.055Z",
+      "syncedAt": "2026-12-16T02:37:33.332Z",
       "priceHigh": 110,
       "lotSize": 136,
       "openDate": "2026-12-16",
       "closeDate": "2026-12-18",
       "allotmentDate": "2026-12-21",
-      "listingDate": "2026-12-23"
+      "listingDate": "2026-12-23",
+      "symbol": "SVATANTRA",
+      "priceLow": 104,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
-      "id": "ig-sillverton-industries",
-      "source": "investorgain",
-      "name": "Sillverton Industries",
-      "exchange": "Mainboard",
+      "id": "nse-SILLVERTON",
+      "source": "NSE",
+      "name": "Sillverton Industries Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "priceHigh": 72,
@@ -168,7 +171,10 @@
       "allotmentDate": "2026-12-21",
       "listingDate": "2026-12-23",
       "igUrl": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
-      "syncedAt": "2026-12-11T04:44:06.054Z"
+      "syncedAt": "2026-12-16T02:37:33.332Z",
+      "symbol": "SILLVERTON",
+      "priceLow": 68,
+      "registrar": "Bigshare Services Private Limited"
     },
     {
       "id": "nse-ADD",
@@ -265,7 +271,7 @@
       "name": "OYO",
       "exchange": "Mainboard",
       "type": "Mainboard",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 13,
       "lotSize": 1153,
       "openDate": "2026-12-11",
@@ -273,7 +279,7 @@
       "allotmentDate": "2026-12-16",
       "listingDate": "2026-12-18",
       "igUrl": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-      "syncedAt": "2026-12-15T06:31:05.386Z"
+      "syncedAt": "2026-12-16T02:37:33.926Z"
     },
     {
       "id": "ig-govindah-nutrition",
@@ -281,7 +287,7 @@
       "name": "Govindah Nutrition",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 178,
       "lotSize": 800,
       "openDate": "2026-12-11",
@@ -289,7 +295,7 @@
       "allotmentDate": "2026-12-16",
       "listingDate": "2026-12-18",
       "igUrl": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-      "syncedAt": "2026-12-15T06:31:05.386Z"
+      "syncedAt": "2026-12-16T02:37:33.926Z"
     },
     {
       "id": "nse-PRISMOYO",
