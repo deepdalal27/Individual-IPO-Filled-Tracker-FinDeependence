@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:37:33.935Z",
+  "updatedAt": "2026-12-16T14:13:11.320Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -10,6 +10,66 @@
   ],
   "meta": {},
   "ipos": [
+    {
+      "id": "ig-supreet-chemicals",
+      "source": "investorgain",
+      "name": "Supreet Chemicals",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "2026-12-28",
+      "listingDate": "2026-12-30",
+      "igUrl": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
+      "syncedAt": "2026-12-16T14:13:11.310Z"
+    },
+    {
+      "id": "ig-krishna-buildspace",
+      "source": "investorgain",
+      "name": "Krishna Buildspace",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "2026-12-28",
+      "listingDate": "2026-12-30",
+      "igUrl": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
+      "syncedAt": "2026-12-16T14:13:11.311Z"
+    },
+    {
+      "id": "ig-neptune-holidays",
+      "source": "investorgain",
+      "name": "Neptune Holidays",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 72,
+      "lotSize": 1600,
+      "openDate": "2026-12-21",
+      "closeDate": "2026-12-23",
+      "allotmentDate": "2026-12-24",
+      "listingDate": "2026-12-29",
+      "igUrl": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
+      "syncedAt": "2026-12-16T14:13:11.311Z"
+    },
+    {
+      "id": "ig-ecofuel-systems",
+      "source": "investorgain",
+      "name": "Ecofuel Systems India",
+      "exchange": "NSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 108,
+      "lotSize": 1200,
+      "openDate": "2026-12-21",
+      "closeDate": "2026-12-23",
+      "allotmentDate": "2026-12-24",
+      "listingDate": "2026-12-29",
+      "igUrl": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
+      "syncedAt": "2026-12-16T14:13:11.311Z"
+    },
     {
       "id": "ig-anjali-labtech",
       "source": "investorgain",
@@ -123,9 +183,9 @@
       "lotSize": 35
     },
     {
-      "id": "ig-harit-industries",
-      "source": "investorgain",
-      "name": "Harit Industries",
+      "id": "nse-HARITIND",
+      "source": "NSE",
+      "name": "Harit Industries Limited",
       "exchange": "NSE SME",
       "type": "SME",
       "statusCode": "U",
@@ -136,7 +196,10 @@
       "allotmentDate": "2026-12-22",
       "listingDate": "2026-12-24",
       "igUrl": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
-      "syncedAt": "2026-12-14T08:44:31.567Z"
+      "syncedAt": "2026-12-16T14:13:10.834Z",
+      "symbol": "HARITIND",
+      "priceLow": 114,
+      "registrar": "Bigshare Services Private Limited"
     },
     {
       "id": "nse-SVATANTRA",
@@ -413,7 +476,7 @@
       "name": "Sobo Films Holdings",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "C",
+      "statusCode": "LT",
       "priceHigh": 81,
       "lotSize": 1600,
       "openDate": "2026-12-09",
@@ -421,7 +484,7 @@
       "allotmentDate": "2026-12-14",
       "listingDate": "2026-12-16",
       "igUrl": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-      "syncedAt": "2026-12-11T21:53:39.296Z"
+      "syncedAt": "2026-12-16T14:13:11.312Z"
     },
     {
       "id": "nse-MEHTAHITEC",
@@ -1295,6 +1358,16 @@
       "listingDate": "2026-10-21",
       "igUrl": "https://www.investorgain.com/gmp/hd-fire-protect-ipo/1902/",
       "syncedAt": "2026-11-05T08:44:58.607Z"
+    },
+    {
+      "id": "ig-transline-technologies",
+      "source": "investorgain",
+      "name": "Transline Technologies",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "igUrl": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
+      "syncedAt": "2026-12-16T14:13:11.310Z"
     }
   ]
 }
