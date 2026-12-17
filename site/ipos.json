@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:19:57.845Z",
+  "updatedAt": "2026-12-17T02:46:25.881Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -290,7 +290,7 @@
       "name": "Meta Tech Ventures",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "O",
+      "statusCode": "CT",
       "priceHigh": 77,
       "lotSize": 1600,
       "openDate": "2026-12-15",
@@ -298,7 +298,7 @@
       "allotmentDate": "2026-12-18",
       "listingDate": "2026-12-22",
       "igUrl": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-      "syncedAt": "2026-12-15T06:31:05.386Z"
+      "syncedAt": "2026-12-17T02:46:25.874Z"
     },
     {
       "id": "nse-DASRA",
@@ -325,7 +325,7 @@
       "name": "Paptech Corp",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "O",
+      "statusCode": "CT",
       "priceHigh": 100,
       "lotSize": 1200,
       "openDate": "2026-12-15",
@@ -333,7 +333,7 @@
       "allotmentDate": "2026-12-18",
       "listingDate": "2026-12-22",
       "igUrl": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/",
-      "syncedAt": "2026-12-15T06:31:05.386Z"
+      "syncedAt": "2026-12-17T02:46:25.874Z"
     },
     {
       "id": "nse-ATOMBERG",
@@ -502,7 +502,7 @@
       "name": "Sobo Films Holdings",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "LT",
+      "statusCode": "C",
       "priceHigh": 81,
       "lotSize": 1600,
       "openDate": "2026-12-09",
@@ -510,7 +510,7 @@
       "allotmentDate": "2026-12-14",
       "listingDate": "2026-12-16",
       "igUrl": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-      "syncedAt": "2026-12-16T14:13:11.312Z"
+      "syncedAt": "2026-12-17T02:46:25.874Z"
     },
     {
       "id": "nse-MEHTAHITEC",
