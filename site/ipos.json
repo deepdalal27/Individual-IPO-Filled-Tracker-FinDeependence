@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:39:28.730Z",
+  "updatedAt": "2026-12-17T16:29:04.447Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -312,7 +312,7 @@
       "name": "Meta Tech Ventures",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 77,
       "lotSize": 1600,
       "openDate": "2026-12-15",
@@ -320,7 +320,7 @@
       "allotmentDate": "2026-12-18",
       "listingDate": "2026-12-22",
       "igUrl": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-      "syncedAt": "2026-12-17T02:46:25.874Z"
+      "syncedAt": "2026-12-17T16:29:04.439Z"
     },
     {
       "id": "nse-DASRA",
@@ -347,7 +347,7 @@
       "name": "Paptech Corp",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 100,
       "lotSize": 1200,
       "openDate": "2026-12-15",
@@ -355,7 +355,7 @@
       "allotmentDate": "2026-12-18",
       "listingDate": "2026-12-22",
       "igUrl": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/",
-      "syncedAt": "2026-12-17T02:46:25.874Z"
+      "syncedAt": "2026-12-17T16:29:04.439Z"
     },
     {
       "id": "nse-ATOMBERG",
