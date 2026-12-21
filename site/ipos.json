@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:40:45.186Z",
+  "updatedAt": "2026-12-21T19:47:03.247Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -43,10 +43,10 @@
       "syncedAt": "2026-12-21T09:40:45.178Z"
     },
     {
-      "id": "ig-supreet-chemicals",
-      "source": "investorgain",
-      "name": "Supreet Chemicals",
-      "exchange": "Mainboard",
+      "id": "nse-SUPREET",
+      "source": "NSE",
+      "name": "Supreet Chemicals Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "openDate": "2026-12-22",
@@ -54,15 +54,18 @@
       "allotmentDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "igUrl": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
-      "syncedAt": "2026-12-17T09:39:28.725Z",
+      "syncedAt": "2026-12-21T19:47:02.765Z",
       "priceHigh": 142,
-      "lotSize": 105
+      "lotSize": 105,
+      "symbol": "SUPREET",
+      "priceLow": 134,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
-      "id": "ig-krishna-buildspace",
-      "source": "investorgain",
-      "name": "Krishna Buildspace",
-      "exchange": "Mainboard",
+      "id": "nse-KBUILD",
+      "source": "NSE",
+      "name": "Krishna Buildspace Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "openDate": "2026-12-22",
@@ -70,15 +73,18 @@
       "allotmentDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "igUrl": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
-      "syncedAt": "2026-12-17T09:39:28.725Z",
+      "syncedAt": "2026-12-21T19:47:02.765Z",
       "priceHigh": 136,
-      "lotSize": 110
+      "lotSize": 110,
+      "symbol": "KBUILD",
+      "priceLow": 129,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
-      "id": "ig-sagar-defence-engineering",
-      "source": "investorgain",
-      "name": "Sagar Defence Engineering",
-      "exchange": "Mainboard",
+      "id": "nse-SDE",
+      "source": "NSE",
+      "name": "Sagar Defence Engineering Limited",
+      "exchange": "NSE, BSE",
       "type": "Mainboard",
       "statusCode": "U",
       "openDate": "2026-12-22",
@@ -86,9 +92,12 @@
       "allotmentDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "igUrl": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
-      "syncedAt": "2026-12-17T09:39:28.725Z",
+      "syncedAt": "2026-12-21T19:47:02.765Z",
       "priceHigh": 98,
-      "lotSize": 153
+      "lotSize": 153,
+      "symbol": "SDE",
+      "priceLow": 93,
+      "registrar": "MUFG Intime India Private Limited"
     },
     {
       "id": "ig-maharaja-polyfab",
