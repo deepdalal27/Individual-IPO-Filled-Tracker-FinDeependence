@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:04:43.880Z",
+  "updatedAt": "2026-12-22T08:47:38.216Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -41,6 +41,38 @@
       "listingDate": "2027-01-04",
       "igUrl": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/",
       "syncedAt": "2026-12-21T09:40:45.178Z"
+    },
+    {
+      "id": "ig-oswal-cables",
+      "source": "investorgain",
+      "name": "Oswal Cables",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "priceHigh": 106,
+      "lotSize": 141,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "listingDate": "2027-01-04",
+      "igUrl": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/",
+      "syncedAt": "2026-12-22T08:47:38.209Z"
+    },
+    {
+      "id": "ig-shriram-food-industry",
+      "source": "investorgain",
+      "name": "Shriram Food Industry",
+      "exchange": "Mainboard",
+      "type": "Mainboard",
+      "statusCode": "U",
+      "priceHigh": 57,
+      "lotSize": 260,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "listingDate": "2027-01-04",
+      "igUrl": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
+      "syncedAt": "2026-12-22T08:47:38.209Z"
     },
     {
       "id": "nse-SUPREET",
