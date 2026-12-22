@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:47:38.216Z",
+  "updatedAt": "2026-12-22T16:40:10.272Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -27,9 +27,9 @@
       "lotSize": 56
     },
     {
-      "id": "ig-conceptia-technologies",
-      "source": "investorgain",
-      "name": "Conceptia Technologies",
+      "id": "nse-CONCEPTIA",
+      "source": "NSE",
+      "name": "Conceptia Technologies Limited",
       "exchange": "NSE SME",
       "type": "SME",
       "statusCode": "U",
@@ -40,7 +40,10 @@
       "allotmentDate": "2026-12-31",
       "listingDate": "2027-01-04",
       "igUrl": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/",
-      "syncedAt": "2026-12-21T09:40:45.178Z"
+      "syncedAt": "2026-12-22T16:40:09.482Z",
+      "symbol": "CONCEPTIA",
+      "priceLow": 77,
+      "registrar": "Integrated Registry Management Services Private Limited"
     },
     {
       "id": "ig-oswal-cables",
@@ -219,13 +222,13 @@
       "name": "NDR InvIT Trust InvIT",
       "exchange": "Mainboard",
       "type": "Mainboard",
-      "statusCode": "CT",
+      "statusCode": "C",
       "openDate": "2026-12-18",
       "closeDate": "2026-12-22",
       "allotmentDate": "2026-12-28",
       "listingDate": "2026-12-31",
       "igUrl": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
-      "syncedAt": "2026-12-22T02:04:43.871Z",
+      "syncedAt": "2026-12-22T16:40:10.265Z",
       "priceHigh": 145,
       "lotSize": 103
     },
@@ -235,7 +238,7 @@
       "name": "Apar Advertisers",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 75,
       "lotSize": 1600,
       "openDate": "2026-12-18",
@@ -243,7 +246,7 @@
       "allotmentDate": "2026-12-23",
       "listingDate": "2026-12-28",
       "igUrl": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
-      "syncedAt": "2026-12-22T02:04:43.871Z"
+      "syncedAt": "2026-12-22T16:40:10.265Z"
     },
     {
       "id": "nse-APPLCONTNR",
