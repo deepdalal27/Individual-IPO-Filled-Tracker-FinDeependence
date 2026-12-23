@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:12:39.831Z",
+  "updatedAt": "2026-12-23T09:03:01.308Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -76,6 +76,22 @@
       "listingDate": "2027-01-04",
       "igUrl": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
       "syncedAt": "2026-12-22T08:47:38.209Z"
+    },
+    {
+      "id": "ig-utazzo-services",
+      "source": "investorgain",
+      "name": "Utazzo Services",
+      "exchange": "BSE SME",
+      "type": "SME",
+      "statusCode": "U",
+      "priceHigh": 63,
+      "lotSize": 2000,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "listingDate": "2027-01-04",
+      "igUrl": "https://www.investorgain.com/gmp/utazzo-services-ipo/2301/",
+      "syncedAt": "2026-12-23T09:03:01.301Z"
     },
     {
       "id": "nse-SUPREET",
