@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:03:01.308Z",
+  "updatedAt": "2026-12-23T16:30:18.594Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -172,7 +172,7 @@
       "name": "Neptune Holidays",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 72,
       "lotSize": 1600,
       "openDate": "2026-12-21",
@@ -180,7 +180,7 @@
       "allotmentDate": "2026-12-24",
       "listingDate": "2026-12-29",
       "igUrl": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
-      "syncedAt": "2026-12-23T02:12:39.821Z"
+      "syncedAt": "2026-12-23T16:30:18.588Z"
     },
     {
       "id": "ig-ecofuel-systems",
@@ -188,7 +188,7 @@
       "name": "Ecofuel Systems India",
       "exchange": "NSE SME",
       "type": "SME",
-      "statusCode": "CT",
+      "statusCode": "C",
       "priceHigh": 108,
       "lotSize": 1200,
       "openDate": "2026-12-21",
@@ -196,7 +196,7 @@
       "allotmentDate": "2026-12-24",
       "listingDate": "2026-12-29",
       "igUrl": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
-      "syncedAt": "2026-12-23T02:12:39.821Z"
+      "syncedAt": "2026-12-23T16:30:18.588Z"
     },
     {
       "id": "nse-ECOFUEL",
