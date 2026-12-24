@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:30:18.594Z",
+  "updatedAt": "2026-12-24T01:50:56.774Z",
   "sources": [
     "NSE",
     "ipopremium.in",
@@ -156,7 +156,7 @@
       "name": "Maharaja Polyfab",
       "exchange": "BSE SME",
       "type": "SME",
-      "statusCode": "O",
+      "statusCode": "CT",
       "priceHigh": 84,
       "lotSize": 1600,
       "openDate": "2026-12-22",
@@ -164,7 +164,7 @@
       "allotmentDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "igUrl": "https://www.investorgain.com/gmp/maharaja-polyfab-ipo/2417/",
-      "syncedAt": "2026-12-22T02:04:43.871Z"
+      "syncedAt": "2026-12-24T01:50:56.765Z"
     },
     {
       "id": "ig-neptune-holidays",
